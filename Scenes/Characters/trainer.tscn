@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dewa378ymho2u"]
+
+[ext_resource type="PackedScene" uid="uid://by1rkhit6yyfs" path="res://Scenes/Characters/character.tscn" id="1_3pwkq"]
+[ext_resource type="Script" uid="uid://cxxf0tnk7jnbo" path="res://Scripts/Trainer.cs" id="2_dbn6p"]
+
+[node name="Trainer" unique_id=1179465668 node_paths=PackedStringArray("WatchTimer") instance=ExtResource("1_3pwkq")]
+script = ExtResource("2_dbn6p")
+WatchTimer = NodePath("Timers/WatchTimer")
+
+[node name="Timers" type="Node" parent="." index="2" unique_id=161690530]
+
+[node name="WatchTimer" type="Timer" parent="Timers" index="0" unique_id=2084330998]
+wait_time = 4.0
+autostart = true
